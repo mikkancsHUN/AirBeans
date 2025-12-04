@@ -1,5 +1,5 @@
 <template>
-    <section class="login__section">
+    <section class="login__view">
         <img src="../assets/icons/airbeans.svg" alt="">
         <h1>AirBeans</h1>
         <form @submit.prevent="handleSubmit">
@@ -28,7 +28,7 @@ export default {
 </script>
 
 <style scoped>
-.login__section {
+.login__view {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -38,19 +38,19 @@ export default {
     color: var(--clr-text);
 }
 
-.login__section img {
+.login__view img {
     width: 100px;
     margin-bottom: 20px;
 }
 
-.login__section h1 {
+.login__view h1 {
     font-family: var(--font-alex-brush);
     font-size: 48px;
     color: var(--clr-heading);
     margin-bottom: 48px;
 }
 
-.login__section form {
+.login__view form {
     display: flex;
     flex-direction: column;
     width: 300px;
@@ -82,11 +82,11 @@ export default {
     color: var(--clr-primary);
 }
 
-.login__section form a {
+.login__view form a {
     text-align: right;
 }
 
-.login__section form button {
+.login__view form button {
     padding: 10px;
     background-color: var(--clr-button-light);
     color: white;
@@ -96,7 +96,7 @@ export default {
     margin-top: 64px;
 }
 
-.login__section .create-account {
+.login__view .create-account {
     text-align: center;
     margin-top: 20px;
 }

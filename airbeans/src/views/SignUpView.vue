@@ -1,5 +1,5 @@
 <template>
-    <section class="signup__section">
+    <section class="signup__view">
         <img src="../assets/icons/airbeans.svg" alt="">
         <h1>AirBeans</h1>
         <form @submit.prevent="handleSubmit">
@@ -31,7 +31,7 @@ export default {
 </script>
 
 <style scoped>
-.signup__section {
+.signup__view {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -41,19 +41,19 @@ export default {
     color: var(--clr-text);
 }
 
-.signup__section img {
+.signup__view img {
     width: 100px;
     margin-bottom: 20px;
 }
 
-.signup__section h1 {
+.signup__view h1 {
     font-family: var(--font-alex-brush);
     font-size: 48px;
     color: var(--clr-heading);
     margin-bottom: 48px;
 }
 
-.signup__section form {
+.signup__view form {
     display: flex;
     flex-direction: column;
     width: 300px;
@@ -85,7 +85,7 @@ export default {
     color: var(--clr-primary);
 }
 
-.signup__section form button {
+.signup__view form button {
     padding: 10px;
     background-color: var(--clr-button-light);
     color: white;
@@ -95,7 +95,7 @@ export default {
     margin-top: 64px;
 }
 
-.signup__section .existing-account {
+.signup__view .existing-account {
     text-align: center;
     margin-top: 20px;
 }
