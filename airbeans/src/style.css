@@ -1,0 +1,23 @@
+:root {
+  --clr-backgorund: linear-gradient(#3d1e17 0%, #0c0603 100%);
+  --clr-heading: #ffc8a9;
+  --clr-primary: #ffd8d2;
+  --clr-sub-primary: #ffc8a9;
+  --clr-button-light: #836250;
+  --clr-button-dark: #934c25;
+  --clr-like-icon: #3d1e17;
+
+  --font-alex-brush: "Alex Brush", cursive;
+  --font-jost: "Jost", sans-serif;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
