@@ -21,3 +21,19 @@
   padding: 0;
   box-sizing: border-box;
 }
+
+p {
+  color: var(--clr-primary);
+  font-family: var(--font-jost);
+}
+
+a {
+  text-decoration: none;
+  color: var(--clr-sub-primary);
+  font-family: var(--font-jost);
+}
+
+button {
+  font-family: var(--font-jost);
+  cursor: pointer;
+}

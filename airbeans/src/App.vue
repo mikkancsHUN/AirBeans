@@ -1,9 +1,14 @@
-<script setup lang="ts">
-</script>
-
 <template>
-    <div class="VueApp"></div>
+    <div class="VueApp">
+        <router-view />
+    </div>
 </template>
+
+<script>
+export default {
+    name: "App",
+};
+</script>
 
 <style scoped>
 .VueApp {
